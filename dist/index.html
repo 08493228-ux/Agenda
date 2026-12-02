@@ -15,14 +15,9 @@
   <section aria-labelledby="form-title">
     <h2 id="form-title">Agregar evento</h2>
     <form id="event-form">
-      <label>Nombre del evento<input name="title" required maxlength="120" placeholder="Ej. Reunión de equipo"></label>
-      <div class="row">
-        <label>Fecha<input name="date" type="date" required></label>
-        <label><span>Hora <small>(opcional)</small></span><input name="time" type="time"></label>
-      </div>
-      <label><span>Descripción <small>(opcional)</small></span><textarea name="description" rows="3" maxlength="500"></textarea></label>
+      <label>Nombre del evento
+      <input name="title" required maxlength="120" placeholder="Ej. Reunión de equipo"></label>
       <button type="submit">Agregar evento</button>
-      <p id="status" role="status"></p>
     </form>
   </section>
   <!-- Lista de eventos generada por JavaScript -->
@@ -30,6 +25,7 @@
     <h2 id="events-title">Eventos registrados</h2>
     <p id="empty">Aún no hay eventos en tu agenda.</p>
     <ul id="events" aria-label="Eventos registrados"></ul>
+    <p id="status" role="status"></p>
   </section>
 </main>
 </body>
